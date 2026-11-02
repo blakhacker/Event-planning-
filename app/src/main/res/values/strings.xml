@@ -1,0 +1,473 @@
+<resources>
+    <string name="app_name">EventStruct</string>
+    <string name="app_tagline">Plan It. Design It. Calculate It. Build It.</string>
+    <string name="studio_badge">ARCHITECTURAL EVENT CAD &amp; 3D STUDIO</string>
+
+    <!-- Navigation & Dashboard Sections -->
+    <string name="nav_dashboard">Studio</string>
+    <string name="nav_create_project">Create New Project</string>
+    <string name="nav_recent_projects">Recent Projects</string>
+    <string name="nav_all_projects">All Projects</string>
+    <string name="nav_structural_planner">2D CAD &amp; 3D Planner</string>
+    <string name="nav_3d_visualizer">3D Structure Studio</string>
+    <string name="nav_material_inventory">Material Inventory</string>
+    <string name="nav_material_calculator">Material Calculator</string>
+    <string name="nav_saved_components">Component Library</string>
+    <string name="nav_reports_exports">Reports &amp; PDF Exports</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="desc_create_project">Venue dimensions &amp; project setup</string>
+    <string name="desc_all_projects">Search, filter &amp; version layouts</string>
+    <string name="desc_structural_planner">Free-move 2D CAD, drag-drop &amp; 3D</string>
+    <string name="desc_3d_visualizer">Interactive 3D perspective &amp; orbit</string>
+    <string name="desc_material_inventory">Warehouse stock &amp; allocation</string>
+    <string name="desc_material_calculator">Exact BOM &amp; stock optimization</string>
+    <string name="desc_saved_components">Trusses, pillars, stages &amp; decor</string>
+    <string name="desc_reports_exports">Printable 2D PDFs, BOM &amp; checklists</string>
+    <string name="desc_settings">Black/White theme, EN/GU &amp; units</string>
+
+    <!-- Dashboard Stats & Empty States -->
+    <string name="stat_projects">Projects</string>
+    <string name="stat_active_unit">Unit</string>
+    <string name="stat_custom_profiles">Library</string>
+    <string name="stat_inventory_skus">Stock SKUs</string>
+    <string name="empty_projects_title">No Projects Created Yet</string>
+    <string name="empty_projects_subtitle">Start a venue project to draw trusses freely at any exact distance, generate inner &amp; outer gazebo frames, view in 3D, and export printable PDFs.</string>
+    <string name="btn_view_all">View All</string>
+    <string name="btn_open_planner">Open Studio</string>
+    <string name="btn_open_3d">3D View</string>
+    <string name="btn_open_reports">Reports</string>
+    <string name="btn_new_project">New Project</string>
+
+    <!-- Project Actions & Metadata -->
+    <string name="action_open">Open in 2D/3D Studio</string>
+    <string name="action_edit">Edit Details</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_create">Create &amp; Open</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_share_export">Export &amp; Share</string>
+
+    <string name="dialog_delete_project_title">Delete Project?</string>
+    <string name="dialog_delete_project_msg">This will permanently remove \"%1$s\" and all its 2D/3D structural components from local storage.</string>
+    <string name="dialog_rename_project_title">Rename Project</string>
+    <string name="copy_suffix">Copy</string>
+
+    <!-- Project Form -->
+    <string name="form_create_title">New Event Structure Project</string>
+    <string name="form_edit_title">Edit Project Specifications</string>
+    <string name="field_event_name">Event / Project Name *</string>
+    <string name="field_client_name">Client Name *</string>
+    <string name="field_event_type">Structure Type</string>
+    <string name="field_venue_name">Venue Name *</string>
+    <string name="field_venue_location">City / Location</string>
+    <string name="field_event_date">Event Date (YYYY-MM-DD)</string>
+    <string name="field_venue_length">Venue Length (%1$s) *</string>
+    <string name="field_venue_width">Venue Width (%1$s) *</string>
+    <string name="field_available_height">Clear Height (%1$s) *</string>
+    <string name="field_venue_env">Venue Type</string>
+    <string name="env_indoor">Indoor</string>
+    <string name="env_outdoor">Outdoor</string>
+    <string name="field_project_notes">Site &amp; Rigging Notes</string>
+    <string name="section_dimensions_unit">Measurement Unit (Stored internally in mm)</string>
+    <string name="error_required_fields">Please enter project name, client name, venue name, and positive dimensions.</string>
+    <string name="error_invalid_dimension">Dimension must be a valid number greater than zero.</string>
+
+    <!-- Event Types -->
+    <string name="event_type_mandap">Wedding Mandap</string>
+    <string name="event_type_gazebo">Grand Gazebo</string>
+    <string name="event_type_concert">Concert Rigging</string>
+    <string name="event_type_exhibition">Exhibition Pavilion</string>
+    <string name="event_type_corporate">Corporate Stage</string>
+    <string name="event_type_custom">Custom Structure</string>
+
+    <!-- Search & Filters -->
+    <string name="search_projects_hint">Search project, client, or venue…</string>
+    <string name="filter_all">All</string>
+    <string name="label_client">Client: %1$s</string>
+    <string name="label_venue">Venue: %1$s</string>
+    <string name="label_date">Date: %1$s</string>
+    <string name="label_modified">Updated: %1$s</string>
+    <string name="label_components_count">%1$d items</string>
+
+    <!-- Units -->
+    <string name="unit_ft">Feet (ft)</string>
+    <string name="unit_in">Inches (in)</string>
+    <string name="unit_m">Metres (m)</string>
+    <string name="unit_cm">Centimetres (cm)</string>
+    <string name="unit_short_ft">ft</string>
+    <string name="unit_short_in">in</string>
+    <string name="unit_short_m">m</string>
+    <string name="unit_short_cm">cm</string>
+    <string name="unit_short_mm">mm</string>
+
+    <!-- Structural Planner Workspace (Phases 1-4) -->
+    <string name="mode_cad">2D CAD</string>
+    <string name="mode_drag_drop">Library</string>
+    <string name="mode_3d_view">3D View</string>
+    <string name="canvas_fixed_venue">Fixed Venue</string>
+    <string name="canvas_open_workspace">Open Canvas</string>
+
+    <string name="tool_select">Select / Free Move</string>
+    <string name="tool_multi_select">Multi-Select</string>
+    <string name="tool_pan">Pan</string>
+    <string name="tool_draw_truss">Truss Line</string>
+    <string name="tool_draw_rect">Rect Frame</string>
+    <string name="tool_draw_circle">Circle / Ring</string>
+    <string name="tool_dimension_pin">Pin Dimension</string>
+    <string name="tool_measure">Measure</string>
+    <string name="tool_exact_input">Exact / Gazebo</string>
+
+    <string name="cad_free_move_active">Free Move (Any Distance)</string>
+    <string name="cad_snap_grid">Grid Snap</string>
+    <string name="cad_snap_node">End/Mid/Intersect Snap</string>
+    <string name="cad_grid_visible">Grid</string>
+    <string name="cad_fit_venue">Fit Venue</string>
+    <string name="cad_zoom_in">Zoom In</string>
+    <string name="cad_zoom_out">Zoom Out</string>
+    <string name="cad_undo">Undo</string>
+    <string name="cad_redo">Redo</string>
+    <string name="cad_layers">Layers</string>
+    <string name="cad_versions">Versions</string>
+    <string name="cad_properties">Inspector</string>
+    <string name="cad_move_step_label">Move Step (%1$s)</string>
+    <string name="cad_custom_step_title">Set Preferred Move / Nudge Distance</string>
+    <string name="cad_nudge_hint">Move selected by exact step or drag freely anywhere:</string>
+    <string name="cad_group">Group</string>
+    <string name="cad_ungroup">Ungroup</string>
+    <string name="cad_copy">Copy</string>
+    <string name="cad_paste">Paste</string>
+    <string name="cad_align_left">Align L</string>
+    <string name="cad_align_center_x">Center X</string>
+    <string name="cad_align_right">Align R</string>
+    <string name="cad_align_top">Align T</string>
+    <string name="cad_align_center_y">Middle Y</string>
+    <string name="cad_align_bottom">Align B</string>
+    <string name="cad_clear_dims">Clear Pins</string>
+
+    <string name="cad_saved_indicator">Saved</string>
+    <string name="cad_out_of_bounds_warning">%1$d item(s) extend outside venue bounds</string>
+    <string name="cad_no_project_title">Select or Create a Project</string>
+    <string name="cad_no_project_subtitle">Choose an existing venue project below or create a new project to open the 2D CAD &amp; 3D structural workspace.</string>
+    <string name="cad_drag_hint">Tap or long-press drag onto canvas. Free movement is enabled by default for exact custom spacing.</string>
+    <string name="cad_measure_result">Dist: %1$s  |  ΔX: %2$s, ΔY: %3$s  |  %4$s°</string>
+    <string name="cad_clear_measurement">Clear</string>
+    <string name="palette_tab_structural">Structural</string>
+    <string name="palette_tab_decorative">Decorative &amp; Stage</string>
+
+    <!-- 3D View Controls -->
+    <string name="cam_iso">Isometric</string>
+    <string name="cam_front">Front</string>
+    <string name="cam_side">Side</string>
+    <string name="cam_top">Top Plan</string>
+    <string name="cam_walk">Perspective</string>
+    <string name="hint_3d_orbit">Drag 1 finger to orbit 360° • Pinch or +/- to zoom • Live from 2D layout</string>
+
+    <!-- Exact Coordinate & Inner/Outer Gazebo Generator -->
+    <string name="exact_input_title">Exact CAD Placement &amp; Structure Builder</string>
+    <string name="tab_single_object">Single Object</string>
+    <string name="tab_rect_frame">4-Truss Frame</string>
+    <string name="tab_gazebo_builder">Inner + Outer Gazebo</string>
+    <string name="field_x_coord">Center X (%1$s)</string>
+    <string name="field_y_coord">Center Y (%1$s)</string>
+    <string name="field_z_coord">Elevation Z (%1$s)</string>
+    <string name="field_comp_length">Length / Diameter (%1$s)</string>
+    <string name="field_comp_width">Cross-Section / Width (%1$s)</string>
+    <string name="field_comp_height">Height / Clear Z (%1$s)</string>
+    <string name="field_outer_length">Outer Frame Length (%1$s)</string>
+    <string name="field_outer_width">Outer Frame Width (%1$s)</string>
+    <string name="field_inner_length">Inner Mandap Length (%1$s)</string>
+    <string name="field_inner_width">Inner Mandap Width (%1$s)</string>
+    <string name="field_pillar_height">Pillar Clear Height (%1$s)</string>
+    <string name="field_rotation_deg">Rotation (0° – 360°)</string>
+    <string name="btn_place_exact">Place Component</string>
+    <string name="btn_place_outer_frame">Generate 4-Truss Frame</string>
+    <string name="btn_generate_gazebo">Generate Complete Inner &amp; Outer Structure</string>
+
+    <!-- Version History -->
+    <string name="versions_sheet_title">Project Version History</string>
+    <string name="versions_save_snapshot">Save Version Snapshot</string>
+    <string name="versions_label_hint">Version Note (e.g. Client Approved Mandap v2)</string>
+    <string name="versions_restore">Restore</string>
+    <string name="versions_empty">No manual snapshots saved yet. Auto-save continuously protects your active layout.</string>
+
+    <!-- Object Property Panel -->
+    <string name="prop_panel_title">Object Property Inspector</string>
+    <string name="prop_no_selection">Select any component on the canvas to edit exact coordinates, preferred spacing, rotation, elevation Z, material, or layer.</string>
+    <string name="prop_component_name">Component Label</string>
+    <string name="prop_material">Material Specification</string>
+    <string name="prop_layer">Drawing Layer</string>
+    <string name="prop_apply_changes">Apply Exact Values</string>
+    <string name="prop_rotate_90">Rotate +90°</string>
+    <string name="prop_rotate_45">Rotate +45°</string>
+    <string name="prop_duplicate">Duplicate</string>
+    <string name="prop_save_profile">Save to Library</string>
+    <string name="prop_delete">Delete Object</string>
+    <string name="prop_locked_layer_msg">Layer is locked. Unlock layer to move or edit this component.</string>
+
+    <!-- Categories (Structural & Decorative Strictly Separated) -->
+    <string name="cat_square_truss">Square Box Truss</string>
+    <string name="cat_circular_truss">Circular Truss / Ring</string>
+    <string name="cat_corner_junction">Truss Junction Cube</string>
+    <string name="cat_pillar">Vertical Pillar</string>
+    <string name="cat_beam">Horizontal / Cross Beam</string>
+    <string name="cat_roof">Roof / Gazebo Frame</string>
+    <string name="cat_stage">Stage Platform &amp; Support</string>
+    <string name="cat_entry_gate">Entry Gate Structure</string>
+    <string name="cat_draping">Fabric Draping</string>
+    <string name="cat_floral">Flower Decoration</string>
+    <string name="cat_decor_panel">Decorative Panel</string>
+    <string name="cat_lighting">Lighting Fixture</string>
+    <string name="cat_led_screen">LED Video Screen</string>
+    <string name="cat_chandelier">Chandelier</string>
+    <string name="cat_furniture">Seating &amp; Tables</string>
+
+    <!-- Materials -->
+    <string name="mat_aluminium">Aluminium 6082-T6</string>
+    <string name="mat_galvanized_steel">Galvanized Steel</string>
+    <string name="mat_mild_steel">Mild Steel</string>
+    <string name="mat_ply_stage">Marine Ply &amp; Aluminium Deck</string>
+    <string name="mat_decor_fabric">Flame-Retardant Fabric / Floral</string>
+    <string name="mat_electronics">Rigged AV / Crystal / Acrylic</string>
+
+    <!-- Layers -->
+    <string name="layer_outer">Outer Structure</string>
+    <string name="layer_main">Main Structure</string>
+    <string name="layer_inner">Inner Structure</string>
+    <string name="layer_roof">Roof Framework</string>
+    <string name="layer_pillars">Pillars &amp; Supports</string>
+    <string name="layer_stage">Stage &amp; Platforms</string>
+    <string name="layer_decoration">Decoration</string>
+    <string name="layer_lighting">Lighting &amp; AV</string>
+    <string name="layer_furniture">Furniture &amp; Seating</string>
+    <string name="layers_sheet_title">CAD Drawing Layers</string>
+    <string name="layer_visible">Visible</string>
+    <string name="layer_hidden">Hidden</string>
+    <string name="layer_locked">Locked</string>
+    <string name="layer_unlocked">Editable</string>
+
+    <!-- Saved Components Library -->
+    <string name="library_standard_trusses">Structural Component Library</string>
+    <string name="library_decorative_presets">Decorative, Lighting &amp; Furniture Library</string>
+    <string name="library_custom_profiles">Custom Saved Truss &amp; Structure Profiles</string>
+    <string name="btn_create_profile">New Custom Profile</string>
+    <string name="empty_custom_profiles">No custom profiles saved yet. Create custom truss lengths or cross-sections here or directly from the Inspector.</string>
+    <string name="dialog_new_profile_title">Create Custom Component Profile</string>
+
+    <!-- Material Calculator & Allocation -->
+    <string name="calc_select_project">Project for Material Calculation</string>
+    <string name="calc_structural_section">Structural Materials (Trusses, Pillars, Stage)</string>
+    <string name="calc_decorative_section">Decorative, Lighting &amp; Furniture</string>
+    <string name="calc_col_calculated">Drawn</string>
+    <string name="calc_col_final">Required</string>
+    <string name="calc_manual_override_badge">Manual Audit Override</string>
+    <string name="calc_adjust_qty">Adjust Qty</string>
+    <string name="calc_reset_override">Reset to Drawn Count</string>
+    <string name="calc_stock_opt_title">Linear Truss Stock-Length Optimization</string>
+    <string name="calc_stock_bar_length">Master Stock Length (%1$s)</string>
+    <string name="calc_total_linear_length">Total Truss Linear Run: %1$s</string>
+    <string name="calc_stock_bars_needed">Master Stock Pieces Needed: %1$d</string>
+    <string name="calc_leftover_wastage">Leftover / Offcut: %1$s (%2$s%% wastage)</string>
+    <string name="calc_empty_components">This project has 0 placed components. Open the 2D/3D Studio to place trusses, pillars, and decorations.</string>
+    <string name="calc_allocate_stock_btn">Confirm Warehouse Allocation</string>
+    <string name="calc_release_stock_btn">Release Allocated Stock</string>
+    <string name="calc_allocated_badge">Stock Allocated for Project</string>
+
+    <!-- Reports & Exports (Section 14) -->
+    <string name="reports_title">Reports, Checklists &amp; Printable Exports</string>
+    <string name="report_2d_pdf_title">1. 2D Structural Drawing PDF</string>
+    <string name="report_2d_pdf_desc">Scaled architectural CAD drawing with title block, venue dimensions, component labels, annotations, legend, and version.</string>
+    <string name="report_bom_pdf_title">2. Material Quantity Report PDF</string>
+    <string name="report_bom_pdf_desc">Complete Structural &amp; Decorative bill of materials with linear stock optimization and audit notes.</string>
+    <string name="report_shortage_pdf_title">3. Inventory Shortage Report PDF</string>
+    <string name="report_shortage_pdf_desc">Warehouse stock comparison detailing required quantities, available inventory, shortages, and surpluses.</string>
+    <string name="report_info_pdf_title">4. Project Information Sheet PDF</string>
+    <string name="report_info_pdf_desc">Client, venue clear height, indoor/outdoor site specs, engineering verification status, and rigging notes.</string>
+    <string name="report_image_png_title">5. High-Resolution 2D Drawing Image (PNG)</string>
+    <string name="report_image_png_desc">Crisp monochrome architectural plan image ready for client presentations and messaging.</string>
+    <string name="report_checklist_title">6. Installation Execution Checklist</string>
+    <string name="report_checklist_export_pdf">Export Checklist PDF</string>
+    <string name="checklist_add_hint">Add custom site installation step…</string>
+    <string name="export_success_msg">Generated %1$s — ready to share or print.</string>
+
+    <!-- Structural Safety Disclaimer & Review Status -->
+    <string name="safety_banner_title">Structural Engineering &amp; Safety Limitation</string>
+    <string name="safety_banner_body">EventStruct is a geometric layout and material-quantity planning studio—not a load-bearing structural certification tool. Any physical installation must be reviewed by a qualified structural engineer for dead loads, live loads, wind loads, rigging connections, bracing, ground support, and stability.</string>
+    <string name="review_status_label">Professional Structural Review Status</string>
+    <string name="review_unverified">Unverified — Engineer Review Required</string>
+    <string name="review_pending">Pending Structural Engineer Review</string>
+    <string name="review_reviewed">Reviewed by Qualified Structural Professional</string>
+
+    <!-- Material Inventory -->
+    <string name="inv_add_item">Add Inventory Item</string>
+    <string name="inv_empty_title">Material Inventory is Empty</string>
+    <string name="inv_empty_subtitle">Add your owned Square Box Trusses, pillars, stage panels, LED screens, and lighting fixtures to compare against project BOMs.</string>
+    <string name="inv_field_name">Material / Truss Name *</string>
+    <string name="inv_field_qty">Available Stock Quantity *</string>
+    <string name="inv_field_supplier">Supplier (Optional)</string>
+    <string name="inv_field_price">Purchase Price (Optional)</string>
+    <string name="inv_status_shortage">Shortage: %1$d</string>
+    <string name="inv_status_surplus">Surplus: +%1$d</string>
+    <string name="inv_status_untracked">Not in Inventory</string>
+    <string name="inv_note_no_autodeduct">Saving a design never auto-deducts stock. Use Material Calculator to explicitly confirm or release project stock allocation.</string>
+
+    <!-- Settings -->
+    <string name="settings_theme_title">Monochrome Studio Theme (Black &amp; White)</string>
+    <string name="settings_theme_subtitle">Switch between Crisp White Paper &amp; Ink Black or Matte Black &amp; Pure White architectural drafting themes.</string>
+    <string name="theme_light_mono">Crisp White &amp; Black</string>
+    <string name="theme_dark_mono">Matte Black &amp; White</string>
+    <string name="settings_language_title">Interface Language / ભાષા</string>
+    <string name="settings_language_subtitle">Switch all menus, CAD tools, 3D views, forms, and PDF reports immediately without losing project work.</string>
+    <string name="lang_english">English</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+    <string name="settings_units_title">Display Measurement Unit</string>
+    <string name="settings_units_subtitle">All physical coordinates &amp; lengths remain stored in millimetres (mm) and never change physical size when switching units.</string>
+    <string name="settings_cad_defaults_title">2D CAD Movement &amp; Snapping</string>
+    <string name="settings_grid_spacing">Reference Grid Spacing (%1$s)</string>
+    <string name="settings_3d_ready_title">Unified 2D CAD, 3D Studio &amp; BOM Engine</string>
+    <string name="settings_3d_ready_body">2D CAD drawings, Drag-and-Drop components, 3D perspective structures, Material BOMs, and Printable PDF exports all read from one unified millimetre-accurate SQLite model.</string>
+
+    <!-- ProjectCanvas 2D Coordinate & Drag-and-Drop Tray -->
+    <string name="canvas_quick_tray_show">Truss &amp; Stage Tray</string>
+    <string name="canvas_quick_tray_hide">Hide Tray</string>
+    <string name="canvas_filter_all">All</string>
+    <string name="canvas_filter_trusses">Trusses</string>
+    <string name="canvas_filter_stages">Stage &amp; Roof</string>
+    <string name="canvas_filter_pillars_decor">Pillars &amp; Decor</string>
+    <string name="canvas_drag_up_hint">Pull up onto grid to drop at exact (X, Y) • Tap to place</string>
+    <string name="canvas_drop_at_coords">DROP @ X:%1$s Y:%2$s %3$s</string>
+    <string name="canvas_origin_label">ORIGIN (0,0)</string>
+
+    <!-- Billing, Orders, Detailed Ledger & Labour Cost -->
+    <string name="nav_billing_orders">Billing &amp; Orders</string>
+    <string name="desc_billing_orders">Add items &amp; prices, % discount &amp; instant bills</string>
+    <string name="nav_ledger_labour">Ledger &amp; Labour Cost</string>
+    <string name="desc_ledger_labour">Payments, expenses ledger &amp; day/night crew</string>
+
+    <string name="billing_tab_orders">Orders &amp; Bills</string>
+    <string name="billing_tab_catalog">Items &amp; Rate Card</string>
+    <string name="billing_add_item">Add Item &amp; Price</string>
+    <string name="billing_edit_item">Edit Item &amp; Price</string>
+    <string name="billing_import_presets">Import Studio Items</string>
+    <string name="billing_search_items_hint">Search item name or category…</string>
+    <string name="billing_empty_catalog_title">No Billing Items in Rate Card</string>
+    <string name="billing_empty_catalog_subtitle">Add your trusses, stages, lighting, decor, or custom services with fixed rates once—or tap Import Studio Items—then add them to any order in one tap.</string>
+    <string name="billing_field_item_name">Item / Description *</string>
+    <string name="billing_field_unit_price">Price / Rate (₹) *</string>
+    <string name="billing_field_unit_label">Unit</string>
+    <string name="billing_field_category">Category / Notes</string>
+
+    <string name="bunit_piece">per pc</string>
+    <string name="bunit_ft">per ft</string>
+    <string name="bunit_sqft">per sq.ft</string>
+    <string name="bunit_set">per set</string>
+    <string name="bunit_day">per day</string>
+    <string name="bunit_lumpsum">lump sum</string>
+
+    <string name="order_new_btn">New Order / Bill</string>
+    <string name="order_edit_btn">Edit Order / Bill</string>
+    <string name="order_empty_title">No Client Orders Created Yet</string>
+    <string name="order_empty_subtitle">Create an order, select items from your rate card or enter custom items, apply any discount percentage, and generate the complete bill immediately.</string>
+    <string name="order_field_title">Order / Event Name *</string>
+    <string name="order_field_client">Client Name *</string>
+    <string name="order_field_phone">Client Phone</string>
+    <string name="order_field_date">Order Date (YYYY-MM-DD)</string>
+    <string name="order_link_project">Link CAD Project (Optional)</string>
+    <string name="order_no_project">Standalone Order</string>
+    <string name="order_import_from_project">Auto-Fill Drawn Project Items</string>
+    <string name="order_select_items_section">Order Items &amp; Quantities</string>
+    <string name="order_tap_catalog_hint">Tap items from your Rate Card to add or increment:</string>
+    <string name="order_add_custom_line">Add Custom Item</string>
+    <string name="order_field_qty">Qty</string>
+    <string name="order_field_rate">Rate (₹)</string>
+    <string name="order_discount_pct_label">Discount (%)</string>
+    <string name="order_bill_summary_title">GENERATED BILL SUMMARY</string>
+    <string name="order_subtotal">Subtotal</string>
+    <string name="order_discount_row">Discount (%1$s%%)</string>
+    <string name="order_net_total">Total Bill Amount</string>
+    <string name="order_paid_amount">Payments Received</string>
+    <string name="order_balance_due">Balance Due</string>
+    <string name="order_status_paid">PAID</string>
+    <string name="order_status_partial">PARTIAL</string>
+    <string name="order_status_unpaid">DUE</string>
+    <string name="order_btn_generate_pdf">Export Bill PDF</string>
+    <string name="order_btn_record_payment">Record Payment</string>
+    <string name="order_invoice_no">Bill #%1$s</string>
+    <string name="order_items_count">%1$d item(s)</string>
+    <string name="order_error_empty">Please enter order name, client name, and at least one billable item.</string>
+
+    <string name="finance_tab_ledger">Payments &amp; Ledger</string>
+    <string name="finance_tab_labour">Labour &amp; Attendance</string>
+
+    <string name="kpi_total_billed">Total Billed</string>
+    <string name="kpi_payments_in">Payments (IN)</string>
+    <string name="kpi_expenses_out">Expenses (OUT)</string>
+    <string name="kpi_net_balance">Ledger Balance</string>
+    <string name="kpi_pending_due">Receivable Due</string>
+    <string name="kpi_labour_unpaid">Labour Payable</string>
+
+    <string name="ledger_add_payment">Payment In (+)</string>
+    <string name="ledger_add_expense">Expense Out (−)</string>
+    <string name="ledger_export_pdf">Ledger PDF</string>
+    <string name="ledger_filter_all">All</string>
+    <string name="ledger_filter_in">Payments In</string>
+    <string name="ledger_filter_out">Expenses Out</string>
+    <string name="ledger_filter_labour">Labour Cost</string>
+    <string name="ledger_search_hint">Search party, particulars, or mode…</string>
+    <string name="ledger_running_bal">Bal: %1$s</string>
+    <string name="ledger_empty_title">No Ledger Entries Recorded</string>
+    <string name="ledger_empty_subtitle">Record every client payment received and every site, transport, sub-rental, or labour expense to track a detailed running-balance ledger.</string>
+    <string name="ledger_field_title">Particulars / Description *</string>
+    <string name="ledger_field_party">Client / Vendor / Person *</string>
+    <string name="ledger_field_amount">Amount (₹) *</string>
+    <string name="ledger_field_date">Date (YYYY-MM-DD)</string>
+    <string name="ledger_field_mode">Payment Mode</string>
+    <string name="ledger_field_category">Ledger Category</string>
+    <string name="ledger_field_link_order">Linked Order (Auto-updates Bill Paid)</string>
+    <string name="ledger_no_order_link">General / Unlinked</string>
+
+    <string name="pmode_cash">Cash</string>
+    <string name="pmode_upi">UPI</string>
+    <string name="pmode_bank">Bank / NEFT</string>
+    <string name="pmode_cheque">Cheque</string>
+
+    <string name="lcat_client_advance">Order Advance / Receipt</string>
+    <string name="lcat_final_settlement">Final Bill Settlement</string>
+    <string name="lcat_transport">Transport &amp; Loading</string>
+    <string name="lcat_generator">Generator &amp; Diesel</string>
+    <string name="lcat_decor">Flowers &amp; Fabric Decor</string>
+    <string name="lcat_subrental">Sub-Rental Material</string>
+    <string name="lcat_hardware">Rigging &amp; Hardware</string>
+    <string name="lcat_labour">Labour &amp; Crew Payout</string>
+    <string name="lcat_food_site">Site Refreshments &amp; Misc</string>
+
+    <string name="labour_add_worker">Add Person</string>
+    <string name="labour_edit_worker">Edit Person &amp; Day/Night Rates</string>
+    <string name="labour_empty_title">No Crew or Labour Added Yet</string>
+    <string name="labour_empty_subtitle">Add each person\'s name with their per-day and per-night charge, then mark attendance to calculate total labour cost and payouts.</string>
+    <string name="labour_field_name">Person\'s Name *</string>
+    <string name="labour_field_role">Role (Rigger, Helper, Electrician…)</string>
+    <string name="labour_field_phone">Phone Number</string>
+    <string name="labour_field_day_rate">Charge per Day (₹) *</string>
+    <string name="labour_field_night_rate">Charge per Night (₹) *</string>
+    <string name="labour_rate_badge">Day: %1$s  •  Night: %2$s</string>
+    <string name="labour_shifts_summary">Day Shifts: %1$s  |  Night Shifts: %2$s</string>
+    <string name="labour_earned_label">Earned</string>
+    <string name="labour_paid_label">Paid</string>
+    <string name="labour_payable_label">Net Payable</string>
+    <string name="labour_quick_day">+1 Day</string>
+    <string name="labour_quick_night">+1 Night</string>
+    <string name="labour_quick_both">+Day &amp; Night</string>
+    <string name="labour_btn_log_attendance">Attendance</string>
+    <string name="labour_btn_pay_worker">Pay Worker</string>
+    <string name="labour_attendance_modal_title">Attendance — %1$s</string>
+    <string name="labour_add_attendance_entry">Log Custom Shift Attendance</string>
+    <string name="labour_day_shifts_input">Day Shifts (e.g. 0, 0.5, 1)</string>
+    <string name="labour_night_shifts_input">Night Shifts (e.g. 0, 0.5, 1)</string>
+    <string name="labour_entry_calc_preview">Calculated Cost: %1$s</string>
+</resources>

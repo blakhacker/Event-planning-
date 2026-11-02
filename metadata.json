@@ -1,0 +1,6 @@
+{
+  "name": "EventStruct",
+  "description": "Professional Event Structural Planning, 2D CAD Drawing, Truss Library & Material Calculation Studio for event decorators and production teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

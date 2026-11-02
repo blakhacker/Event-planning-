@@ -1,0 +1,473 @@
+<resources>
+    <string name="app_name">EventStruct</string>
+    <string name="app_tagline">આયોજન કરો. ડિઝાઇન કરો. ગણતરી કરો. નિર્માણ કરો.</string>
+    <string name="studio_badge">આર્કિટેક્ચરલ ઇવેન્ટ CAD અને 3D સ્ટુડિયો</string>
+
+    <!-- Navigation & Dashboard Sections -->
+    <string name="nav_dashboard">સ્ટુડિયો</string>
+    <string name="nav_create_project">નવો પ્રોજેક્ટ બનાવો</string>
+    <string name="nav_recent_projects">તાજેતરના પ્રોજેક્ટ્સ</string>
+    <string name="nav_all_projects">બધા પ્રોજેક્ટ્સ</string>
+    <string name="nav_structural_planner">2D CAD અને 3D પ્લાનર</string>
+    <string name="nav_3d_visualizer">3D સ્ટ્રક્ચર સ્ટુડિયો</string>
+    <string name="nav_material_inventory">મટીરીયલ ઇન્વેન્ટરી</string>
+    <string name="nav_material_calculator">મટીરીયલ કેલ્ક્યુલેટર</string>
+    <string name="nav_saved_components">કોમ્પોનન્ટ લાઇબ્રેરી</string>
+    <string name="nav_reports_exports">રિપોર્ટ્સ અને PDF એક્સપોર્ટ</string>
+    <string name="nav_settings">સેટિંગ્સ</string>
+
+    <string name="desc_create_project">સ્થળના માપ અને પ્રોજેક્ટ સેટઅપ</string>
+    <string name="desc_all_projects">શોધો, ફિલ્ટર કરો અને વર્ઝન સાચવો</string>
+    <string name="desc_structural_planner">ફ્રી-મૂવ 2D CAD, ડ્રેગ-ડ્રોપ અને 3D</string>
+    <string name="desc_3d_visualizer">ઇન્ટરેક્ટિવ 3D વિઝ્યુલાઇઝેશન</string>
+    <string name="desc_material_inventory">ગોડાઉન સ્ટોક અને ફાળવણી</string>
+    <string name="desc_material_calculator">ચોક્કસ BOM અને સ્ટોક ઓપ્ટિમાઇઝેશન</string>
+    <string name="desc_saved_components">ટ્રસ, પિલર, સ્ટેજ અને ડેકોરેશન</string>
+    <string name="desc_reports_exports">પ્રિન્ટેબલ 2D PDF, BOM અને ચેકલિસ્ટ</string>
+    <string name="desc_settings">બ્લેક/વ્હાઇટ થીમ, ભાષા અને એકમો</string>
+
+    <!-- Dashboard Stats & Empty States -->
+    <string name="stat_projects">પ્રોજેક્ટ્સ</string>
+    <string name="stat_active_unit">એકમ</string>
+    <string name="stat_custom_profiles">લાઇબ્રેરી</string>
+    <string name="stat_inventory_skus">સ્ટોક વસ્તુઓ</string>
+    <string name="empty_projects_title">હજુ સુધી કોઈ પ્રોજેક્ટ બનાવ્યો નથી</string>
+    <string name="empty_projects_subtitle">કોઈપણ પસંદગીના અંતરે ટ્રસ મૂકવા, ઇનર અને આઉટર ગઝેબો ફ્રેમ બનાવવા, 3D માં જોવા અને PDF એક્સપોર્ટ કરવા નવો પ્રોજેક્ટ શરૂ કરો.</string>
+    <string name="btn_view_all">બધા જુઓ</string>
+    <string name="btn_open_planner">સ્ટુડિયો ખોલો</string>
+    <string name="btn_open_3d">3D વ્યૂ</string>
+    <string name="btn_open_reports">રિપોર્ટ્સ</string>
+    <string name="btn_new_project">નવો પ્રોજેક્ટ</string>
+
+    <!-- Project Actions & Metadata -->
+    <string name="action_open">2D/3D સ્ટુડિયોમાં ખોલો</string>
+    <string name="action_edit">વિગતો સુધારો</string>
+    <string name="action_duplicate">ડુપ્લિકેટ કરો</string>
+    <string name="action_rename">નામ બદલો</string>
+    <string name="action_delete">કાઢી નાખો</string>
+    <string name="action_cancel">રદ કરો</string>
+    <string name="action_save">સેવ કરો</string>
+    <string name="action_create">બનાવો અને ખોલો</string>
+    <string name="action_confirm">પુષ્ટિ કરો</string>
+    <string name="action_close">બંધ કરો</string>
+    <string name="action_back">પાછા</string>
+    <string name="action_share_export">એક્સપોર્ટ અને શેર કરો</string>
+
+    <string name="dialog_delete_project_title">પ્રોજેક્ટ કાઢી નાખવો છે?</string>
+    <string name="dialog_delete_project_msg">આ \"%1$s\" અને તેના તમામ 2D/3D કોમ્પોનન્ટ્સને કાયમી ધોરણે દૂર કરશે.</string>
+    <string name="dialog_rename_project_title">પ્રોજેક્ટનું નામ બદલો</string>
+    <string name="copy_suffix">નકલ</string>
+
+    <!-- Project Form -->
+    <string name="form_create_title">નવો ઇવેન્ટ સ્ટ્રક્ચર પ્રોજેક્ટ</string>
+    <string name="form_edit_title">પ્રોજેક્ટ વિગતો સુધારો</string>
+    <string name="field_event_name">ઇવેન્ટ / પ્રોજેક્ટનું નામ *</string>
+    <string name="field_client_name">ક્લાયન્ટનું નામ *</string>
+    <string name="field_event_type">સ્ટ્રક્ચરનો પ્રકાર</string>
+    <string name="field_venue_name">સ્થળનું નામ (Venue) *</string>
+    <string name="field_venue_location">શહેર / સ્થળ</string>
+    <string name="field_event_date">ઇવેન્ટ તારીખ (YYYY-MM-DD)</string>
+    <string name="field_venue_length">સ્થળની લંબાઈ (%1$s) *</string>
+    <string name="field_venue_width">સ્થળની પહોળાઈ (%1$s) *</string>
+    <string name="field_available_height">ઉપલબ્ધ ઊંચાઈ (%1$s) *</string>
+    <string name="field_venue_env">સ્થળનો પ્રકાર</string>
+    <string name="env_indoor">ઇન્ડોર</string>
+    <string name="env_outdoor">આઉટડોર</string>
+    <string name="field_project_notes">સાઇટ અને રિગિંગ નોંધ</string>
+    <string name="section_dimensions_unit">માપનો એકમ (આંતરિક રીતે mm માં સંગ્રહિત)</string>
+    <string name="error_required_fields">કૃપા કરીને પ્રોજેક્ટનું નામ, ક્લાયન્ટનું નામ, સ્થળનું નામ અને માન્ય માપ દાખલ કરો.</string>
+    <string name="error_invalid_dimension">માપ શૂન્ય કરતાં મોટી માન્ય સંખ્યા હોવી જોઈએ.</string>
+
+    <!-- Event Types -->
+    <string name="event_type_mandap">લગ્ન મંડપ</string>
+    <string name="event_type_gazebo">ગ્રાન્ડ ગઝેબો</string>
+    <string name="event_type_concert">કોન્સર્ટ રિગિંગ</string>
+    <string name="event_type_exhibition">એક્ઝિબિશન પેવેલિયન</string>
+    <string name="event_type_corporate">કોર્પોરેટ સ્ટેજ</string>
+    <string name="event_type_custom">કસ્ટમ સ્ટ્રક્ચર</string>
+
+    <!-- Search & Filters -->
+    <string name="search_projects_hint">પ્રોજેક્ટ, ક્લાયન્ટ અથવા સ્થળ શોધો…</string>
+    <string name="filter_all">બધા</string>
+    <string name="label_client">ક્લાયન્ટ: %1$s</string>
+    <string name="label_venue">સ્થળ: %1$s</string>
+    <string name="label_date">તારીખ: %1$s</string>
+    <string name="label_modified">અપડેટ: %1$s</string>
+    <string name="label_components_count">%1$d વસ્તુઓ</string>
+
+    <!-- Units -->
+    <string name="unit_ft">ફૂટ (ft)</string>
+    <string name="unit_in">ઇંચ (in)</string>
+    <string name="unit_m">મીટર (m)</string>
+    <string name="unit_cm">સેન્ટીમીટર (cm)</string>
+    <string name="unit_short_ft">ft</string>
+    <string name="unit_short_in">in</string>
+    <string name="unit_short_m">m</string>
+    <string name="unit_short_cm">cm</string>
+    <string name="unit_short_mm">mm</string>
+
+    <!-- Structural Planner Workspace (Phases 1-4) -->
+    <string name="mode_cad">2D CAD</string>
+    <string name="mode_drag_drop">લાઇબ્રેરી</string>
+    <string name="mode_3d_view">3D વ્યૂ</string>
+    <string name="canvas_fixed_venue">ફિક્સ્ડ સ્થળ</string>
+    <string name="canvas_open_workspace">ઓપન કેનવાસ</string>
+
+    <string name="tool_select">પસંદ / ફ્રી મૂવ</string>
+    <string name="tool_multi_select">મલ્ટી-સિલેક્ટ</string>
+    <string name="tool_pan">કેનવાસ ખસેડો</string>
+    <string name="tool_draw_truss">ટ્રસ લાઇન</string>
+    <string name="tool_draw_rect">ચોરસ ફ્રેમ</string>
+    <string name="tool_draw_circle">વર્તુળ / રિંગ</string>
+    <string name="tool_dimension_pin">માપ રેખા</string>
+    <string name="tool_measure">માપપટ્ટી</string>
+    <string name="tool_exact_input">ચોક્કસ / ગઝેબો</string>
+
+    <string name="cad_free_move_active">ફ્રી મૂવ (કોઈપણ અંતર)</string>
+    <string name="cad_snap_grid">ગ્રીડ સ્નેપ</string>
+    <string name="cad_snap_node">પોઇન્ટ/મધ્ય/છેદન સ્નેપ</string>
+    <string name="cad_grid_visible">ગ્રીડ</string>
+    <string name="cad_fit_venue">ફિટ વ્યૂ</string>
+    <string name="cad_zoom_in">ઝૂમ ઇન</string>
+    <string name="cad_zoom_out">ઝૂમ આઉટ</string>
+    <string name="cad_undo">અનડૂ</string>
+    <string name="cad_redo">રીડૂ</string>
+    <string name="cad_layers">લેયર્સ</string>
+    <string name="cad_versions">વર્ઝન</string>
+    <string name="cad_properties">પ્રોપર્ટીઝ</string>
+    <string name="cad_move_step_label">ખસેડવાનું અંતર (%1$s)</string>
+    <string name="cad_custom_step_title">પસંદગીનું ખસેડવાનું અંતર (Step) સેટ કરો</string>
+    <string name="cad_nudge_hint">ચોક્કસ અંતરે ખસેડો અથવા મુક્તપણે ડ્રેગ કરો:</string>
+    <string name="cad_group">ગ્રુપ</string>
+    <string name="cad_ungroup">અનગ્રુપ</string>
+    <string name="cad_copy">કોપી</string>
+    <string name="cad_paste">પેસ્ટ</string>
+    <string name="cad_align_left">ડાબે</string>
+    <string name="cad_align_center_x">મધ્ય X</string>
+    <string name="cad_align_right">જમણે</string>
+    <string name="cad_align_top">ઉપર</string>
+    <string name="cad_align_center_y">મધ્ય Y</string>
+    <string name="cad_align_bottom">નીચે</string>
+    <string name="cad_clear_dims">માપ હટાવો</string>
+
+    <string name="cad_saved_indicator">સેવ થયું</string>
+    <string name="cad_out_of_bounds_warning">%1$d કોમ્પોનન્ટ સ્થળની સીમાની બહાર છે</string>
+    <string name="cad_no_project_title">પ્રોજેક્ટ પસંદ કરો અથવા બનાવો</string>
+    <string name="cad_no_project_subtitle">2D CAD અને 3D સ્ટ્રક્ચરલ સ્ટુડિયો ખોલવા માટે નીચેથી પ્રોજેક્ટ પસંદ કરો અથવા નવો બનાવો.</string>
+    <string name="cad_drag_hint">કેનવાસ પર ટેપ અથવા ડ્રેગ કરો. કોઈપણ અંતરે ગોઠવવા માટે ફ્રી-મૂવ ડિફોલ્ટ રૂપે ચાલુ છે.</string>
+    <string name="cad_measure_result">અંતર: %1$s  |  ΔX: %2$s, ΔY: %3$s  |  %4$s°</string>
+    <string name="cad_clear_measurement">હટાવો</string>
+    <string name="palette_tab_structural">સ્ટ્રક્ચરલ</string>
+    <string name="palette_tab_decorative">ડેકોરેશન અને સ્ટેજ</string>
+
+    <!-- 3D View Controls -->
+    <string name="cam_iso">આઇસોમેટ્રિક</string>
+    <string name="cam_front">સામેથી</string>
+    <string name="cam_side">બાજુથી</string>
+    <string name="cam_top">ઉપરથી</string>
+    <string name="cam_walk">પરિપ્રેક્ષ્ય</string>
+    <string name="hint_3d_orbit">360° ફેરવવા 1 આંગળી ડ્રેગ કરો • ઝૂમ કરવા +/- વાપરો • 2D પ્લાનમાંથી લાઇવ 3D</string>
+
+    <!-- Exact Coordinate & Inner/Outer Gazebo Generator -->
+    <string name="exact_input_title">ચોક્કસ CAD પ્લેસમેન્ટ અને ગઝેબો બિલ્ડર</string>
+    <string name="tab_single_object">સિંગલ ઓબ્જેક્ટ</string>
+    <string name="tab_rect_frame">4-ટ્રસ ફ્રેમ</string>
+    <string name="tab_gazebo_builder">ઇનર + આઉટર ગઝેબો</string>
+    <string name="field_x_coord">કેન્દ્ર X (%1$s)</string>
+    <string name="field_y_coord">કેન્દ્ર Y (%1$s)</string>
+    <string name="field_z_coord">ઊંચાઈ Z (%1$s)</string>
+    <string name="field_comp_length">લંબાઈ / વ્યાસ (%1$s)</string>
+    <string name="field_comp_width">ક્રોસ-સેક્શન / પહોળાઈ (%1$s)</string>
+    <string name="field_comp_height">ઊંચાઈ H (%1$s)</string>
+    <string name="field_outer_length">આઉટર ફ્રેમ લંબાઈ (%1$s)</string>
+    <string name="field_outer_width">આઉટર ફ્રેમ પહોળાઈ (%1$s)</string>
+    <string name="field_inner_length">ઇનર મંડપ લંબાઈ (%1$s)</string>
+    <string name="field_inner_width">ઇનર મંડપ પહોળાઈ (%1$s)</string>
+    <string name="field_pillar_height">પિલર ઊંચાઈ (%1$s)</string>
+    <string name="field_rotation_deg">રોટેશન (0° – 360°)</string>
+    <string name="btn_place_exact">કોમ્પોનન્ટ મૂકો</string>
+    <string name="btn_place_outer_frame">4-ટ્રસ ફ્રેમ બનાવો</string>
+    <string name="btn_generate_gazebo">સંપૂર્ણ ઇનર અને આઉટર સ્ટ્રક્ચર બનાવો</string>
+
+    <!-- Version History -->
+    <string name="versions_sheet_title">પ્રોજેક્ટ વર્ઝન હિસ્ટ્રી</string>
+    <string name="versions_save_snapshot">નવું વર્ઝન સેવ કરો</string>
+    <string name="versions_label_hint">વર્ઝન નોંધ (દા.ત. મંડપ ફાઇનલ v2)</string>
+    <string name="versions_restore">રીસ્ટોર કરો</string>
+    <string name="versions_empty">હજુ કોઈ મેન્યુઅલ વર્ઝન સેવ નથી. ઓટો-સેવ સતત તમારા કામને સુરક્ષિત રાખે છે.</string>
+
+    <!-- Object Property Panel -->
+    <string name="prop_panel_title">ઓબ્જેક્ટ પ્રોપર્ટી પેનલ</string>
+    <string name="prop_no_selection">ચોક્કસ યામ, અંતર, રોટેશન, Z-ઊંચાઈ, મટીરીયલ અને લેયર સુધારવા કેનવાસ પર કોમ્પોનન્ટ પસંદ કરો.</string>
+    <string name="prop_component_name">કોમ્પોનન્ટનું નામ</string>
+    <string name="prop_material">મટીરીયલ</string>
+    <string name="prop_layer">ડ્રોઇંગ લેયર</string>
+    <string name="prop_apply_changes">ચોક્કસ ફેરફાર લાગુ કરો</string>
+    <string name="prop_rotate_90">+90° ફેરવો</string>
+    <string name="prop_rotate_45">+45° ફેરવો</string>
+    <string name="prop_duplicate">ડુપ્લિકેટ</string>
+    <string name="prop_save_profile">લાઇબ્રેરીમાં સેવ</string>
+    <string name="prop_delete">ઓબ્જેક્ટ કાઢો</string>
+    <string name="prop_locked_layer_msg">આ લેયર લોક કરેલ છે. ફેરફાર કરવા અનલોક કરો.</string>
+
+    <!-- Categories -->
+    <string name="cat_square_truss">સ્ક્વેર બોક્સ ટ્રસ</string>
+    <string name="cat_circular_truss">સર્ક્યુલર ટ્રસ / રિંગ</string>
+    <string name="cat_corner_junction">ટ્રસ જંક્શન ક્યુબ</string>
+    <string name="cat_pillar">ઊભો પિલર (સ્તંભ)</string>
+    <string name="cat_beam">આડો / ક્રોસ બીમ</string>
+    <string name="cat_roof">રૂફ / ગઝેબો ફ્રેમ</string>
+    <string name="cat_stage">સ્ટેજ પ્લેટફોર્મ અને સપોર્ટ</string>
+    <string name="cat_entry_gate">એન્ટ્રી ગેટ સ્ટ્રક્ચર</string>
+    <string name="cat_draping">ફેબ્રિક ડ્રેપિંગ (પડદા)</string>
+    <string name="cat_floral">ફૂલ ડેકોરેશન</string>
+    <string name="cat_decor_panel">ડેકોરેટિવ પેનલ / જાળી</string>
+    <string name="cat_lighting">લાઇટિંગ ફિક્સ્ચર</string>
+    <string name="cat_led_screen">LED વિડિયો સ્ક્રીન</string>
+    <string name="cat_chandelier">ઝુમ્મર (Chandelier)</string>
+    <string name="cat_furniture">બેઠક અને ટેબલ્સ</string>
+
+    <!-- Materials -->
+    <string name="mat_aluminium">એલ્યુમિનિયમ 6082-T6</string>
+    <string name="mat_galvanized_steel">ગેલ્વેનાઇઝ્ડ સ્ટીલ</string>
+    <string name="mat_mild_steel">માઇલ્ડ સ્ટીલ</string>
+    <string name="mat_ply_stage">મરીન પ્લાય અને એલ્યુમિનિયમ ડેક</string>
+    <string name="mat_decor_fabric">ફાયર-રિટાર્ડન્ટ ફેબ્રિક / ફ્લોરલ</string>
+    <string name="mat_electronics">AV / ક્રિસ્ટલ / એક્રેલિક</string>
+
+    <!-- Layers -->
+    <string name="layer_outer">આઉટર સ્ટ્રક્ચર</string>
+    <string name="layer_main">મેઇન સ્ટ્રક્ચર</string>
+    <string name="layer_inner">ઇનર સ્ટ્રક્ચર</string>
+    <string name="layer_roof">રૂફ ફ્રેમવર્ક</string>
+    <string name="layer_pillars">પિલર્સ અને સપોર્ટ</string>
+    <string name="layer_stage">સ્ટેજ અને પ્લેટફોર્મ</string>
+    <string name="layer_decoration">ડેકોરેશન</string>
+    <string name="layer_lighting">લાઇટિંગ અને AV</string>
+    <string name="layer_furniture">ફર્નિચર અને બેઠક</string>
+    <string name="layers_sheet_title">CAD ડ્રોઇંગ લેયર્સ</string>
+    <string name="layer_visible">દૃશ્યમાન</string>
+    <string name="layer_hidden">છુપાયેલ</string>
+    <string name="layer_locked">લોક</string>
+    <string name="layer_unlocked">સુધારી શકાય</string>
+
+    <!-- Saved Components Library -->
+    <string name="library_standard_trusses">સ્ટ્રક્ચરલ કોમ્પોનન્ટ લાઇબ્રેરી</string>
+    <string name="library_decorative_presets">ડેકોરેશન, લાઇટિંગ અને ફર્નિચર લાઇબ્રેરી</string>
+    <string name="library_custom_profiles">કસ્ટમ સેવ કરેલી ટ્રસ પ્રોફાઇલ્સ</string>
+    <string name="btn_create_profile">નવી કસ્ટમ પ્રોફાઇલ</string>
+    <string name="empty_custom_profiles">હજુ કોઈ કસ્ટમ પ્રોફાઇલ સેવ નથી. અહીંથી અથવા પ્લાનરમાંથી કસ્ટમ લંબાઈ બનાવો.</string>
+    <string name="dialog_new_profile_title">કસ્ટમ કોમ્પોનન્ટ પ્રોફાઇલ બનાવો</string>
+
+    <!-- Material Calculator & Allocation -->
+    <string name="calc_select_project">મટીરીયલ ગણતરી માટે પ્રોજેક્ટ</string>
+    <string name="calc_structural_section">સ્ટ્રક્ચરલ મટીરીયલ્સ (ટ્રસ, પિલર, સ્ટેજ)</string>
+    <string name="calc_decorative_section">ડેકોરેશન, લાઇટિંગ અને ફર્નિચર</string>
+    <string name="calc_col_calculated">ડ્રોઇંગ મુજબ</string>
+    <string name="calc_col_final">જરૂરી જથ્થો</string>
+    <string name="calc_manual_override_badge">મેન્યુઅલ ઓડિટ ફેરફાર</string>
+    <string name="calc_adjust_qty">જથ્થો બદલો</string>
+    <string name="calc_reset_override">ડ્રોઇંગ ગણતરી પર રીસેટ</string>
+    <string name="calc_stock_opt_title">ટ્રસ સ્ટોક-લંબાઈ ઓપ્ટિમાઇઝેશન</string>
+    <string name="calc_stock_bar_length">માસ્ટર સ્ટોક લંબાઈ (%1$s)</string>
+    <string name="calc_total_linear_length">કુલ ટ્રસ લંબાઈ: %1$s</string>
+    <string name="calc_stock_bars_needed">જરૂરી માસ્ટર સ્ટોક નંગ: %1$d</string>
+    <string name="calc_leftover_wastage">વધેલી લંબાઈ / બગાડ: %1$s (%2$s%%)</string>
+    <string name="calc_empty_components">આ પ્રોજેક્ટમાં 0 કોમ્પોનન્ટ્સ છે. ટ્રસ ઉમેરવા 2D/3D સ્ટુડિયો ખોલો.</string>
+    <string name="calc_allocate_stock_btn">ગોડાઉન સ્ટોક ફાળવણીની પુષ્ટિ કરો</string>
+    <string name="calc_release_stock_btn">ફાળવેલ સ્ટોક મુક્ત કરો</string>
+    <string name="calc_allocated_badge">આ પ્રોજેક્ટ માટે સ્ટોક ફાળવાયેલ છે</string>
+
+    <!-- Reports & Exports -->
+    <string name="reports_title">રિપોર્ટ્સ, ચેકલિસ્ટ અને PDF એક્સપોર્ટ</string>
+    <string name="report_2d_pdf_title">1. 2D સ્ટ્રક્ચરલ ડ્રોઇંગ PDF</string>
+    <string name="report_2d_pdf_desc">ટાઇટલ બ્લોક, સ્થળના માપ, કોમ્પોનન્ટ લેબલ્સ, સ્કેલ, લેજન્ડ અને વર્ઝન સાથે પ્રિન્ટેબલ CAD ડ્રોઇંગ.</string>
+    <string name="report_bom_pdf_title">2. મટીરીયલ જથ્થા રિપોર્ટ PDF</string>
+    <string name="report_bom_pdf_desc">સ્ટ્રક્ચરલ અને ડેકોરેશન મટીરીયલની સંપૂર્ણ યાદી અને સ્ટોક ઓપ્ટિમાઇઝેશન.</string>
+    <string name="report_shortage_pdf_title">3. ઇન્વેન્ટરી ઘટ રિપોર્ટ PDF</string>
+    <string name="report_shortage_pdf_desc">જરૂરી જથ્થો, ઉપલબ્ધ સ્ટોક, ઘટ અને વધારાની સરખામણી કરતો રિપોર્ટ.</string>
+    <string name="report_info_pdf_title">4. પ્રોજેક્ટ માહિતી શીટ PDF</string>
+    <string name="report_info_pdf_desc">ક્લાયન્ટ, સ્થળની ઊંચાઈ, સાઇટ વિગતો, સુરક્ષા ચકાસણી સ્થિતિ અને નોંધો.</string>
+    <string name="report_image_png_title">5. હાઇ-રિઝોલ્યુશન 2D ડ્રોઇંગ ઇમેજ (PNG)</string>
+    <string name="report_image_png_desc">ક્લાયન્ટ પ્રેઝન્ટેશન અને શેરિંગ માટે સ્વચ્છ આર્કિટેક્ચરલ પ્લાન ઇમેજ.</string>
+    <string name="report_checklist_title">6. ઇન્સ્ટોલેશન એક્ઝિક્યુશન ચેકલિસ્ટ</string>
+    <string name="report_checklist_export_pdf">ચેકલિસ્ટ PDF એક્સપોર્ટ કરો</string>
+    <string name="checklist_add_hint">નવું સાઇટ ઇન્સ્ટોલેશન પગલું ઉમેરો…</string>
+    <string name="export_success_msg">%1$s તૈયાર છે — શેર અથવા પ્રિન્ટ કરો.</string>
+
+    <!-- Structural Safety Disclaimer -->
+    <string name="safety_banner_title">સ્ટ્રક્ચરલ સુરક્ષા અને વ્યાવસાયિક મર્યાદા</string>
+    <string name="safety_banner_body">EventStruct માત્ર ભૌમિતિક આયોજન અને મટીરીયલ જથ્થાની ગણતરી કરે છે—તે લોડ-બેરિંગ સુરક્ષાનું પ્રમાણપત્ર નથી. કોઈપણ વાસ્તવિક બાંધકામ પહેલાં લાયકાત ધરાવતા સ્ટ્રક્ચરલ એન્જિનિયર દ્વારા ડેડ લોડ, લાઇવ લોડ, પવનનું દબાણ, બ્રેસિંગ અને પાયાની ચકાસણી કરાવવી ફરજિયાત છે.</string>
+    <string name="review_status_label">વ્યાવસાયિક સ્ટ્રક્ચરલ ચકાસણી સ્થિતિ</string>
+    <string name="review_unverified">ચકાસ્યા વિનાનું — એન્જિનિયર સમીક્ષા જરૂરી</string>
+    <string name="review_pending">સ્ટ્રક્ચરલ એન્જિનિયર સમીક્ષા બાકી</string>
+    <string name="review_reviewed">સ્ટ્રક્ચરલ નિષ્ણાત દ્વારા ચકાસાયેલ</string>
+
+    <!-- Material Inventory -->
+    <string name="inv_add_item">ઇન્વેન્ટરી વસ્તુ ઉમેરો</string>
+    <string name="inv_empty_title">મટીરીયલ ઇન્વેન્ટરી ખાલી છે</string>
+    <string name="inv_empty_subtitle">પ્રોજેક્ટમાં પડતી ઘટ કે વધારાની ગણતરી કરવા તમારા સ્ક્વેર બોક્સ ટ્રસ, પિલર, સ્ટેજ, LED સ્ક્રીન અને લાઇટ્સ ઉમેરો.</string>
+    <string name="inv_field_name">મટીરીયલ / ટ્રસનું નામ *</string>
+    <string name="inv_field_qty">ઉપલબ્ધ સ્ટોક જથ્થો *</string>
+    <string name="inv_field_supplier">સપ્લાયર (વૈકલ્પિક)</string>
+    <string name="inv_field_price">ખરીદ કિંમત (વૈકલ્પિક)</string>
+    <string name="inv_status_shortage">ઘટ: %1$d</string>
+    <string name="inv_status_surplus">વધારો: +%1$d</string>
+    <string name="inv_status_untracked">ઇન્વેન્ટરીમાં નથી</string>
+    <string name="inv_note_no_autodeduct">ડિઝાઇન સેવ કરવાથી સ્ટોક આપમેળે કપાતો નથી. મટીરીયલ કેલ્ક્યુલેટરમાંથી સ્ટોક ફાળવણીની પુષ્ટિ કરો.</string>
+
+    <!-- Settings -->
+    <string name="settings_theme_title">મોનોક્રોમ સ્ટુડિયો થીમ (બ્લેક એન્ડ વ્હાઇટ)</string>
+    <string name="settings_theme_subtitle">સ્વચ્છ વ્હાઇટ પેપર અને ઇન્ક બ્લેક અથવા મેટ બ્લેક અને વ્હાઇટ આર્કિટેક્ચરલ થીમ પસંદ કરો.</string>
+    <string name="theme_light_mono">વ્હાઇટ અને બ્લેક</string>
+    <string name="theme_dark_mono">મેટ બ્લેક અને વ્હાઇટ</string>
+    <string name="settings_language_title">ઇન્ટરફેસ ભાષા / Language</string>
+    <string name="settings_language_subtitle">પ્રોજેક્ટ ડેટા ગુમાવ્યા વિના તમામ મેનુ, CAD ટૂલ્સ, 3D વ્યૂ અને PDF રિપોર્ટ્સની ભાષા બદલો.</string>
+    <string name="lang_english">English</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+    <string name="settings_units_title">માપ દર્શાવવાનો એકમ</string>
+    <string name="settings_units_subtitle">તમામ ભૌતિક માપ મિલીમીટર (mm) માં સંગ્રહિત રહે છે અને એકમ બદલવાથી વસ્તુનું ભૌતિક કદ બદલાતું નથી.</string>
+    <string name="settings_cad_defaults_title">2D CAD મૂવમેન્ટ અને સ્નેપિંગ</string>
+    <string name="settings_grid_spacing">રેફરન્સ ગ્રીડ અંતર (%1$s)</string>
+    <string name="settings_3d_ready_title">યુનિફાઇડ 2D CAD, 3D સ્ટુડિયો અને BOM એન્જિન</string>
+    <string name="settings_3d_ready_body">2D CAD ડ્રોઇંગ, ડ્રેગ-એન્ડ-ડ્રોપ, 3D સ્ટ્રક્ચર, મટીરીયલ ગણતરી અને PDF રિપોર્ટ્સ એક જ ચોક્કસ SQLite મોડેલ પરથી કામ કરે છે.</string>
+
+    <!-- ProjectCanvas 2D Coordinate & Drag-and-Drop Tray -->
+    <string name="canvas_quick_tray_show">ટ્રસ અને સ્ટેજ ટ્રે</string>
+    <string name="canvas_quick_tray_hide">ટ્રે છુપાવો</string>
+    <string name="canvas_filter_all">બધા</string>
+    <string name="canvas_filter_trusses">ટ્રસ</string>
+    <string name="canvas_filter_stages">સ્ટેજ અને રૂફ</string>
+    <string name="canvas_filter_pillars_decor">પિલર અને ડેકોર</string>
+    <string name="canvas_drag_up_hint">ચોક્કસ (X, Y) પર મૂકવા ગ્રીડ પર ઉપર ખેંચો • મૂકવા ટેપ કરો</string>
+    <string name="canvas_drop_at_coords">મૂકો @ X:%1$s Y:%2$s %3$s</string>
+    <string name="canvas_origin_label">મૂળ (0,0)</string>
+
+    <!-- Billing, Orders, Detailed Ledger & Labour Cost -->
+    <string name="nav_billing_orders">બિલિંગ અને ઓર્ડર્સ</string>
+    <string name="desc_billing_orders">વસ્તુઓના ભાવ, % ડિસ્કાઉન્ટ અને બિલ</string>
+    <string name="nav_ledger_labour">ખાતાવહી અને મજૂરી ખર્ચ</string>
+    <string name="desc_ledger_labour">પેમેન્ટ, ખર્ચ ખાતાવહી અને દિવસ/રાત હાજરી</string>
+
+    <string name="billing_tab_orders">ઓર્ડર્સ અને બિલ</string>
+    <string name="billing_tab_catalog">વસ્તુઓ અને ભાવ</string>
+    <string name="billing_add_item">વસ્તુ અને ભાવ ઉમેરો</string>
+    <string name="billing_edit_item">વસ્તુ અને ભાવ સુધારો</string>
+    <string name="billing_import_presets">સ્ટુડિયો વસ્તુઓ ઉમેરો</string>
+    <string name="billing_search_items_hint">વસ્તુનું નામ કે કેટેગરી શોધો…</string>
+    <string name="billing_empty_catalog_title">ભાવ યાદીમાં હજુ કોઈ વસ્તુ નથી</string>
+    <string name="billing_empty_catalog_subtitle">તમારા ટ્રસ, સ્ટેજ, લાઇટિંગ કે ડેકોરેશનની વસ્તુઓ ભાવ સાથે એકવાર સેવ કરો—અને દરેક ઓર્ડરમાં સીધી ઉમેરીને તરત બિલ બનાવો.</string>
+    <string name="billing_field_item_name">વસ્તુ / વિગતનું નામ *</string>
+    <string name="billing_field_unit_price">ભાવ / દર (₹) *</string>
+    <string name="billing_field_unit_label">એકમ</string>
+    <string name="billing_field_category">કેટેગરી / નોંધ</string>
+
+    <string name="bunit_piece">પ્રતિ નંગ</string>
+    <string name="bunit_ft">પ્રતિ ફૂટ</string>
+    <string name="bunit_sqft">પ્રતિ ચો.ફૂટ</string>
+    <string name="bunit_set">પ્રતિ સેટ</string>
+    <string name="bunit_day">પ્રતિ દિવસ</string>
+    <string name="bunit_lumpsum">લમ્પ સમ</string>
+
+    <string name="order_new_btn">નવો ઓર્ડર / બિલ</string>
+    <string name="order_edit_btn">ઓર્ડર / બિલ સુધારો</string>
+    <string name="order_empty_title">હજુ કોઈ ઓર્ડર કે બિલ નથી</string>
+    <string name="order_empty_subtitle">નવો ઓર્ડર બનાવો, વસ્તુઓ ઉમેરો, ડિસ્કાઉન્ટ % આપો અને તરત જ ક્લાયન્ટનું સંપૂર્ણ બિલ જનરેટ કરો.</string>
+    <string name="order_field_title">ઓર્ડર / ઇવેન્ટનું નામ *</string>
+    <string name="order_field_client">ક્લાયન્ટનું નામ *</string>
+    <string name="order_field_phone">ક્લાયન્ટ ફોન</string>
+    <string name="order_field_date">ઓર્ડર તારીખ (YYYY-MM-DD)</string>
+    <string name="order_link_project">CAD પ્રોજેક્ટ જોડો (વૈકલ્પિક)</string>
+    <string name="order_no_project">સ્વતંત્ર ઓર્ડર</string>
+    <string name="order_import_from_project">પ્રોજેક્ટની વસ્તુઓ ઓટો-ઉમેરો</string>
+    <string name="order_select_items_section">ઓર્ડરની વસ્તુઓ અને જથ્થો</string>
+    <string name="order_tap_catalog_hint">ભાવ યાદીમાંથી વસ્તુ ઉમેરવા ટેપ કરો:</string>
+    <string name="order_add_custom_line">કસ્ટમ વસ્તુ ઉમેરો</string>
+    <string name="order_field_qty">જથ્થો</string>
+    <string name="order_field_rate">ભાવ (₹)</string>
+    <string name="order_discount_pct_label">ડિસ્કાઉન્ટ (%)</string>
+    <string name="order_bill_summary_title">જનરેટ થયેલ બિલ વિગત</string>
+    <string name="order_subtotal">પેટા સરવાળો (Subtotal)</string>
+    <string name="order_discount_row">ડિસ્કાઉન્ટ (%1$s%%)</string>
+    <string name="order_net_total">કુલ બિલ રકમ</string>
+    <string name="order_paid_amount">મળેલ પેમેન્ટ</string>
+    <string name="order_balance_due">બાકી રકમ</string>
+    <string name="order_status_paid">ચૂકવાઈ ગયું</string>
+    <string name="order_status_partial">અંશતઃ બાકી</string>
+    <string name="order_status_unpaid">બાકી</string>
+    <string name="order_btn_generate_pdf">બિલ PDF એક્સપોર્ટ</string>
+    <string name="order_btn_record_payment">પેમેન્ટ નોંધો</string>
+    <string name="order_invoice_no">બિલ #%1$s</string>
+    <string name="order_items_count">%1$d વસ્તુઓ</string>
+    <string name="order_error_empty">કૃપા કરીને ઓર્ડરનું નામ, ક્લાયન્ટનું નામ અને ઓછામાં ઓછી 1 વસ્તુ ઉમેરો.</string>
+
+    <string name="finance_tab_ledger">પેમેન્ટ અને ખાતાવહી</string>
+    <string name="finance_tab_labour">મજૂરી અને હાજરી</string>
+
+    <string name="kpi_total_billed">કુલ બિલ</string>
+    <string name="kpi_payments_in">મળેલ પેમેન્ટ (IN)</string>
+    <string name="kpi_expenses_out">કુલ ખર્ચ (OUT)</string>
+    <string name="kpi_net_balance">ખાતાવહી સિલક</string>
+    <string name="kpi_pending_due">ઉઘરાણી બાકી</string>
+    <string name="kpi_labour_unpaid">મજૂરી બાકી</string>
+
+    <string name="ledger_add_payment">પેમેન્ટ જમા (+)</string>
+    <string name="ledger_add_expense">ખર્ચ ઉધાર (−)</string>
+    <string name="ledger_export_pdf">ખાતાવહી PDF</string>
+    <string name="ledger_filter_all">બધા</string>
+    <string name="ledger_filter_in">આવક (પેમેન્ટ)</string>
+    <string name="ledger_filter_out">જાવક (ખર્ચ)</string>
+    <string name="ledger_filter_labour">મજૂરી ખર્ચ</string>
+    <string name="ledger_search_hint">પાર્ટી, વિગત કે મોડ શોધો…</string>
+    <string name="ledger_running_bal">સિલક: %1$s</string>
+    <string name="ledger_empty_title">ખાતાવહીમાં હજુ કોઈ નોંધ નથી</string>
+    <string name="ledger_empty_subtitle">ક્લાયન્ટ પાસેથી મળેલ દરેક પેમેન્ટ અને ટ્રાન્સપોર્ટ, ડેકોર કે મજૂરીના ખર્ચની વિગતવાર ખાતાવહી અહીં જાળવો.</string>
+    <string name="ledger_field_title">વિગત / વર્ણન *</string>
+    <string name="ledger_field_party">ક્લાયન્ટ / વેપારી / વ્યક્તિ *</string>
+    <string name="ledger_field_amount">રકમ (₹) *</string>
+    <string name="ledger_field_date">તારીખ (YYYY-MM-DD)</string>
+    <string name="ledger_field_mode">પેમેન્ટ માધ્યમ</string>
+    <string name="ledger_field_category">ખાતાવહી કેટેગરી</string>
+    <string name="ledger_field_link_order">ઓર્ડર જોડો (બિલ પેમેન્ટ અપડેટ થશે)</string>
+    <string name="ledger_no_order_link">સામાન્ય / જોડાયેલ નથી</string>
+
+    <string name="pmode_cash">રોકડ (Cash)</string>
+    <string name="pmode_upi">UPI</string>
+    <string name="pmode_bank">બેંક / NEFT</string>
+    <string name="pmode_cheque">ચેક</string>
+
+    <string name="lcat_client_advance">ઓર્ડર એડવાન્સ / જમા</string>
+    <string name="lcat_final_settlement">ફાઇનલ બિલ ચૂકવણી</string>
+    <string name="lcat_transport">ટ્રાન્સપોર્ટ અને ભાડું</string>
+    <string name="lcat_generator">જનરેટર અને ડીઝલ</string>
+    <string name="lcat_decor">ફૂલ અને ડેકોરેશન ખર્ચ</string>
+    <string name="lcat_subrental">ભાડાનું મટીરીયલ</string>
+    <string name="lcat_hardware">રિગિંગ અને હાર્ડવેર</string>
+    <string name="lcat_labour">મજૂરી અને કારીગર ચૂકવણી</string>
+    <string name="lcat_food_site">સાઇટ ચા-નાસ્તો અને પરચૂરણ</string>
+
+    <string name="labour_add_worker">વ્યક્તિ ઉમેરો</string>
+    <string name="labour_edit_worker">વ્યક્તિ અને દિવસ/રાત ચાર્જ સુધારો</string>
+    <string name="labour_empty_title">હજુ કોઈ કારીગર કે મજૂર ઉમેર્યા નથી</string>
+    <string name="labour_empty_subtitle">વ્યક્તિનું નામ, દિવસનો ચાર્જ અને રાતનો ચાર્જ સેટ કરો અને હાજરી પૂરીને કુલ મજૂરી ગણો.</string>
+    <string name="labour_field_name">વ્યક્તિનું નામ *</string>
+    <string name="labour_field_role">કામ (રિગર, હેલ્પર, ઇલેક્ટ્રિશિયન…)</string>
+    <string name="labour_field_phone">ફોન નંબર</string>
+    <string name="labour_field_day_rate">દિવસનો ચાર્જ (₹) *</string>
+    <string name="labour_field_night_rate">રાતનો ચાર્જ (₹) *</string>
+    <string name="labour_rate_badge">દિવસ: %1$s  •  રાત: %2$s</string>
+    <string name="labour_shifts_summary">દિવસ હાજરી: %1$s  |  રાત હાજરી: %2$s</string>
+    <string name="labour_earned_label">કુલ મજૂરી</string>
+    <string name="labour_paid_label">ચૂકવેલ</string>
+    <string name="labour_payable_label">બાકી ચૂકવણી</string>
+    <string name="labour_quick_day">+1 દિવસ</string>
+    <string name="labour_quick_night">+1 રાત</string>
+    <string name="labour_quick_both">+દિવસ અને રાત</string>
+    <string name="labour_btn_log_attendance">હાજરી પત્રક</string>
+    <string name="labour_btn_pay_worker">ચૂકવણી કરો</string>
+    <string name="labour_attendance_modal_title">હાજરી — %1$s</string>
+    <string name="labour_add_attendance_entry">કસ્ટમ હાજરી નોંધો</string>
+    <string name="labour_day_shifts_input">દિવસ શિફ્ટ (દા.ત. 0, 0.5, 1)</string>
+    <string name="labour_night_shifts_input">રાત શિફ્ટ (દા.ત. 0, 0.5, 1)</string>
+    <string name="labour_entry_calc_preview">ગણતરી મુજબ ખર્ચ: %1$s</string>
+</resources>
